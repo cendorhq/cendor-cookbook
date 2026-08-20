@@ -23,7 +23,8 @@ formula. The same call is written to a tamper-evident, signed audit trail and ve
 and cache **writes**, each billed differently.
 
 ⚠️ **Pre-flight token counting for Claude is approximate.** `o200k` under-counts Claude
-by a measured **1.49×** (English) / **1.14×** (code), so a projection is a projection.
+by a measured **1.49×** (Opus 4.7 / Sonnet 5 / Fable 5 ids) / **1.14×** (Sonnet 4.5 /
+Haiku 4.5), so a projection is a projection.
 The usage printed below is *settled* — what Anthropic reported — and that one is exact.
 
 ## Run it

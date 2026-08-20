@@ -15,8 +15,9 @@ cache reads into `input_tokens` as a `cached` subset and tracks cache writes as 
 category, so the cost follows Anthropic's formula instead of a two-rate approximation.
 
 ⚠️ **Token counting for Claude is approximate before the call.** `o200k` under-counts Claude by a
-measured 1.49× (English) / 1.14× (code), so a *pre-flight* projection is a projection. The number
-printed below is settled usage — what Anthropic reported — and that one is exact.
+measured 1.49× (Opus 4.7 / Sonnet 5 / Fable 5 ids) / 1.14× (Sonnet 4.5 / Haiku 4.5), so a
+*pre-flight* projection is a projection. The number printed below is settled usage — what
+Anthropic reported — and that one is exact.
 
 Offline: fake `messages.create` shape. No key, no network. Run:
   uv run python recipes/providers/anthropic/main.py
